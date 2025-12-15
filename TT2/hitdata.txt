@@ -1,0 +1,26 @@
+#Batch CD-search tool	NIH/NLM/NCBI
+#cdsid	QM3-qcdsearch-2633071B666720A-D66960F236D4E22
+#datatype	hitsConcise Results
+#status	0
+#Start time	2024-09-27T09:58:51	Run time	0:00:00:12
+#status	Warning: Too many queries.	msg	Error(s) occurred during search, the result may be incomplete
+
+Query	Hit type	PSSM-ID	From	To	E-Value	Bitscore	Accession	Short name	Incomplete	Superfamily
+Q#1 - >AT1G22360.1	superfamily	471961	8	475	4.69598e-104	318.137	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#2 - >AT1G22370.2	superfamily	471961	12	475	1.43221e-91	286.695	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#3 - >AT1G22380.1	superfamily	471961	9	478	1.73025e-109	332.389	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#4 - >AT1G22370.1	superfamily	471961	4	305	1.62107e-61	202.721	cl10013	Glycosyltransferase_GTB-type superfamily	N	 - 
+Q#5 - >AT1G22360.2	superfamily	471961	8	463	6.76576e-98	301.574	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#6 - >AT1G22400.1	superfamily	471961	14	453	1.46907e-102	314.285	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#7 - >AT1G78270.1	superfamily	471961	5	480	6.39419e-99	305.393	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#8 - >AT1G22340.1	superfamily	471961	12	481	1.90362e-99	307.11	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#9 - >AT5G05890.1	superfamily	471961	2	455	2.94245e-122	363.591	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#10 - >AT5G05880.1	superfamily	471961	2	451	1.46953e-124	369.369	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#11 - >XP_010025429.2	superfamily	471961	2	475	2.29713e-97	301.717	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#12 - >XP_010025430.2	superfamily	471961	18	477	5.35845e-91	284.625	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#13 - >XP_010027304.2	superfamily	471961	18	477	4.84563e-89	279.617	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#14 - >XP_039156217.1	superfamily	471961	14	481	4.20609e-97	301.332	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#15 - >XP_039156216.1	superfamily	471961	93	554	1.20756e-89	283.469	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#16 - >XP_010025432.2	superfamily	471961	1	474	7.08647e-94	291.944	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#17 - >XP_010025434.2	superfamily	471961	14	482	8.90915e-93	290.161	cl10013	Glycosyltransferase_GTB-type superfamily	 - 	 - 
+Q#18 - >XP_039169337.1	superfamily	471961	12	262	1.63114e-14	72.7569	cl10013	Glycosyltransferase_GTB-type superfamily	C	 - 

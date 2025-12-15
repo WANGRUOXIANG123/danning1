@@ -1,0 +1,11 @@
+# BLASTP 2.12.0+
+# Query: AT1G06240.1
+# Database: Eu_pro_sim.fa.TBtoolsDB
+# Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score
+# 5 hits found
+AT1G06240.1	XP_039160247.1	64.644	379	124	4	6	382	15	385	6.91e-156	444
+AT1G06240.1	XP_010035841.2	64.644	379	124	4	6	382	15	385	6.91e-156	444
+AT1G06240.1	XP_010035840.2	64.644	379	124	4	6	382	15	385	6.91e-156	444
+AT1G06240.1	XP_039161028.1	74.477	239	54	1	144	382	1	232	1.56e-125	361
+AT1G06240.1	XP_010067171.1	33.910	289	164	6	77	339	9	296	1.36e-40	145
+# BLAST processed 1 queries
